@@ -1,0 +1,190 @@
+/* Style moderne et polyvalent */
+:root {
+	font-family: "Segoe UI", Arial, sans-serif;
+	color: #1f2937;
+	background: #f1f5f9;
+	font-synthesis: none;
+	text-rendering: optimizeLegibility;
+	-webkit-font-smoothing: antialiased;
+	--primary: #4f46e5;
+	--surface: #fff;
+	--muted: #64748b;
+}
+
+* {
+	box-sizing: border-box;
+}
+
+html {
+	scroll-behavior: smooth;
+}
+
+body {
+	min-width: 320px;
+	min-height: 100vh;
+	margin: 0;
+	line-height: 1.6;
+	background: #f1f5f9;
+}
+
+header,
+main,
+footer {
+	width: min(100% - 2rem, 1100px);
+	margin-inline: auto;
+}
+
+header,
+footer {
+	padding-block: 1.5rem;
+}
+
+header {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 1rem;
+}
+
+nav {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.75rem 1.25rem;
+}
+
+main {
+	padding-block: 1rem 3rem;
+}
+
+section,
+article,
+.card {
+	margin-block: 1.25rem;
+}
+
+h1,
+h2,
+h3 {
+	color: #111827;
+	line-height: 1.2;
+}
+
+h1 {
+	font-size: clamp(2rem, 5vw, 3.5rem);
+	letter-spacing: -0.04em;
+}
+
+p {
+	color: var(--muted);
+}
+
+ul,
+ol {
+	padding-left: 1.5rem;
+}
+
+a {
+	color: var(--primary);
+	text-decoration: none;
+}
+
+a:hover {
+	text-decoration: underline;
+}
+
+section,
+article,
+.card {
+	padding: clamp(1.25rem, 4vw, 2rem);
+	border: 1px solid #e2e8f0;
+	border-radius: 14px;
+	background: var(--surface);
+	box-shadow: 0 12px 30px rgb(15 23 42 / 8%);
+}
+
+button,
+input,
+select,
+textarea {
+	font: inherit;
+}
+
+button {
+	padding: 0.7rem 1.1rem;
+	border: 0;
+	border-radius: 9px;
+	background: var(--primary);
+	color: #fff;
+	font-weight: 600;
+	cursor: pointer;
+}
+
+button:hover {
+	background: #4338ca;
+}
+
+input,
+select,
+textarea {
+	width: 100%;
+	padding: 0.7rem 0.85rem;
+	border: 1px solid #cbd5e1;
+	border-radius: 9px;
+	background: #fff;
+}
+
+label {
+	display: block;
+	margin-bottom: 0.35rem;
+	font-weight: 600;
+}
+
+table {
+	width: 100%;
+	border-collapse: collapse;
+	background: var(--surface);
+}
+
+th,
+td {
+	padding: 0.75rem;
+	border-bottom: 1px solid #e2e8f0;
+	text-align: left;
+}
+
+th {
+	color: #111827;
+}
+
+:focus-visible {
+	outline: 3px solid rgb(99 102 241 / 40%);
+	outline-offset: 2px;
+}
+
+img {
+	max-width: 100%;
+	height: auto;
+	border-radius: 10px;
+}
+
+video {
+	max-width: 100%;
+	height: auto;
+}
+
+footer {
+	color: var(--muted);
+	text-align: center;
+}
+
+@media (max-width: 600px) {
+	header {
+		align-items: flex-start;
+		flex-direction: column;
+	}
+
+	table {
+		display: block;
+		overflow-x: auto;
+	}
+}
