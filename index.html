@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<link rel="stylesheet" href="style.css">
+	<script src="script.js" defer></script>
+	<title>Document</title>
+</head>
+<body>
+	<header>
+		<h1> Développeur Web </h1>
+	</header>
+	<nav aria-label="Navigation principale">
+		<a href="#about">À propos</a>
+		<a href="#contact">Contact</a>
+	</nav>
+	<main>
+		<section id="about">
+			<article>
+				<h2> A propos de moi </h2>
+				<p> je suis un developpeur web.</p>
+				<h3>Étapes de développement d'un site web</h3>
+				<ol>
+					<li>Analyser les besoins du client</li>
+					<li>Concevoir la structure et le design du site</li>
+					<li>Développer et tester les fonctionnalités</li>
+					<li>Mettre le site en ligne et assurer sa maintenance</li>
+				</ol>
+				<h3>Autres tâches d'un développeur web</h3>
+				<ul>
+					<li>Corriger les bugs</li>
+					<li>Optimiser les performances</li>
+					<li>Mettre à jour la documentation</li>
+				</ul>
+			</article>
+		</section>
+		<section id="contact">
+			<h2>Contact</h2>
+			<form id="contact-form" action="#" method="post">
+				<label for="nom">Nom :</label>
+				<input type="text" id="nom" name="nom" required>
+				<label for="email">Adresse e-mail :</label>
+				<input type="email" id="email" name="email" required>
+				<label for="message">Message :</label>
+				<textarea id="message" name="message" rows="5" required></textarea>
+				<button type="submit">Envoyer</button>
+			</form>
+		</section>
+	</main>
+	<footer>
+		<p>&copy; 2025</p>
+	</footer>
+</body>
+</html>
